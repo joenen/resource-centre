@@ -17,6 +17,7 @@ l = [
 def menu():
     x = -1
     # valid choices are 0 to 4 (0 = Quit)
+
     while not 0 <= x <= 5:
         print("\n==============================================")
         print("RESOURCE CENTRE SYSTEM:")
